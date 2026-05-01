@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compiled binaries
+a.out
+*.o
+*.ll
+output.ll
+
+# PyCharm terminal history (Windows paths synced into WSL)
+C\:\\Users\\*
+
+# Reference files (not our project)
+Major_Project_FinalReport_removed.pdf
+third_review.pptx
+
+# Temporary files
+/tmp/
+*.tmp
+
+# Logs (keep structure, ignore contents)
+logs/*.json
+
+# Playwright screenshots (generated on demand)
+ui_screenshots/
+
+# Generated report/helper scripts (keep reports themselves)
+generate_report.py
+generate_presentation_manual.py
+generate_ppt_v2.py
+generate_ppt_v3.py
+generate_ppt.py
+read_pptx.py
+read_handbook.py
+gen_images.py
+gen_diagrams_v2.py
+take_screenshots.py
+take_ss2.py
+
+# Temporary/extracted files
+temp.c
+extracted_logo_*
+

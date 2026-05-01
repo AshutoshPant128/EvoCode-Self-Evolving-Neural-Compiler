@@ -1,0 +1,35 @@
+EvoCode Evaluation Report
+==================================================
+
+vs_-O2:
+  agent_mean: 67.66084004634448
+  baseline_mean: 85.65458379500737
+  diff_mean: -17.993743748662887
+  diff_ci_95: (-55.31392682950426, 19.326439332178488)
+  ttest_stat: -0.9833414334253018
+  ttest_p: 0.33305230615392
+  wilcoxon_stat: 133.0
+  wilcoxon_p: 0.17849611324735748
+  significant_005: False
+
+vs_-O3:
+  agent_mean: 67.66084004634448
+  baseline_mean: 75.49390178956659
+  diff_mean: -7.833061743222113
+  diff_ci_95: (-23.092888963192916, 7.426765476748691)
+  ttest_stat: -1.046907970940011
+  ttest_p: 0.3032365351837414
+  wilcoxon_stat: 38.0
+  wilcoxon_p: 0.0008079344363874253
+  significant_005: False
+
+vs_oracle:
+  agent_mean: 67.66084004634448
+  oracle_mean: nan
+  gap: nan
+
+accuracy:
+  correct: 9
+  total: 32
+  pct: 28.125
+

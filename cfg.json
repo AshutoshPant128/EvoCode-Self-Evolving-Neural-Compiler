@@ -1,0 +1,1140 @@
+{
+  "cfg_version": 2,
+  "nodes": [
+    {
+      "label": "entry",
+      "instructions": [
+        "%3 = alloca i32*, align 8",
+        "%4 = alloca i32*, align 8",
+        "%5 = alloca i32, align 4",
+        "store i32* %0, i32** %3, align 8",
+        "store i32* %1, i32** %4, align 8",
+        "%6 = load i32*, i32** %3, align 8",
+        "%7 = load i32, i32* %6, align 4",
+        "store i32 %7, i32* %5, align 4",
+        "%8 = load i32*, i32** %4, align 8",
+        "%9 = load i32, i32* %8, align 4",
+        "%10 = load i32*, i32** %3, align 8",
+        "store i32 %9, i32* %10, align 4",
+        "%11 = load i32, i32* %5, align 4",
+        "%12 = load i32*, i32** %4, align 8",
+        "store i32 %11, i32* %12, align 4",
+        "ret void"
+      ],
+      "features": {
+        "n_instructions": 16,
+        "n_arithmetic": 0,
+        "n_memory": 15,
+        "n_branches": 0,
+        "n_calls": 0,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 1,
+        "n_defs": 10,
+        "n_uses": 27,
+        "n_live_in_estimate": 2,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 0,
+        "n_predecessors": 0,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 0
+      }
+    },
+    {
+      "label": "partition.entry",
+      "instructions": [
+        "%3 = alloca i32, align 4",
+        "%4 = alloca i32, align 4",
+        "%5 = alloca i32, align 4",
+        "%6 = alloca i32, align 4",
+        "%7 = alloca i32, align 4",
+        "store i32 %0, i32* %3, align 4",
+        "store i32 %1, i32* %4, align 4",
+        "%8 = load i32, i32* %4, align 4",
+        "%9 = sext i32 %8 to i64",
+        "%10 = getelementptr inbounds [5000 x i32], [5000 x i32]* @arr, i64 0, i64 %9",
+        "%11 = load i32, i32* %10, align 4",
+        "store i32 %11, i32* %5, align 4",
+        "%12 = load i32, i32* %3, align 4",
+        "%13 = sub nsw i32 %12, 1",
+        "store i32 %13, i32* %6, align 4",
+        "%14 = load i32, i32* %3, align 4",
+        "store i32 %14, i32* %7, align 4",
+        "br label %15"
+      ],
+      "features": {
+        "n_instructions": 18,
+        "n_arithmetic": 1,
+        "n_memory": 15,
+        "n_branches": 1,
+        "n_calls": 0,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 1,
+        "has_return": 0,
+        "n_defs": 12,
+        "n_uses": 30,
+        "n_live_in_estimate": 3,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 1,
+        "n_predecessors": 0,
+        "n_select": 0,
+        "n_gep": 1,
+        "function_id": 1
+      }
+    },
+    {
+      "label": "15",
+      "instructions": [
+        "%16 = load i32, i32* %7, align 4",
+        "%17 = load i32, i32* %4, align 4",
+        "%18 = icmp slt i32 %16, %17",
+        "br i1 %18, label %19, label %39"
+      ],
+      "features": {
+        "n_instructions": 4,
+        "n_arithmetic": 0,
+        "n_memory": 2,
+        "n_branches": 1,
+        "n_calls": 0,
+        "n_comparisons": 1,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 0,
+        "n_defs": 3,
+        "n_uses": 10,
+        "n_live_in_estimate": 4,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 2,
+        "n_predecessors": 2,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 1
+      }
+    },
+    {
+      "label": "19",
+      "instructions": [
+        "%20 = load i32, i32* %7, align 4",
+        "%21 = sext i32 %20 to i64",
+        "%22 = getelementptr inbounds [5000 x i32], [5000 x i32]* @arr, i64 0, i64 %21",
+        "%23 = load i32, i32* %22, align 4",
+        "%24 = load i32, i32* %5, align 4",
+        "%25 = icmp slt i32 %23, %24",
+        "br i1 %25, label %26, label %35"
+      ],
+      "features": {
+        "n_instructions": 7,
+        "n_arithmetic": 0,
+        "n_memory": 4,
+        "n_branches": 1,
+        "n_calls": 0,
+        "n_comparisons": 1,
+        "n_phi": 0,
+        "n_cast": 1,
+        "has_return": 0,
+        "n_defs": 6,
+        "n_uses": 16,
+        "n_live_in_estimate": 4,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 2,
+        "n_predecessors": 3,
+        "n_select": 0,
+        "n_gep": 1,
+        "function_id": 1
+      }
+    },
+    {
+      "label": "26",
+      "instructions": [
+        "%27 = load i32, i32* %6, align 4",
+        "%28 = add nsw i32 %27, 1",
+        "store i32 %28, i32* %6, align 4",
+        "%29 = load i32, i32* %6, align 4",
+        "%30 = sext i32 %29 to i64",
+        "%31 = getelementptr inbounds [5000 x i32], [5000 x i32]* @arr, i64 0, i64 %30",
+        "%32 = load i32, i32* %7, align 4",
+        "%33 = sext i32 %32 to i64",
+        "%34 = getelementptr inbounds [5000 x i32], [5000 x i32]* @arr, i64 0, i64 %33",
+        "call void @swap(i32* noundef %31, i32* noundef %34)",
+        "br label %35"
+      ],
+      "features": {
+        "n_instructions": 11,
+        "n_arithmetic": 1,
+        "n_memory": 6,
+        "n_branches": 1,
+        "n_calls": 1,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 2,
+        "has_return": 0,
+        "n_defs": 8,
+        "n_uses": 21,
+        "n_live_in_estimate": 3,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 2,
+        "n_predecessors": 2,
+        "n_select": 0,
+        "n_gep": 2,
+        "function_id": 1
+      }
+    },
+    {
+      "label": "35",
+      "instructions": [
+        "br label %36"
+      ],
+      "features": {
+        "n_instructions": 1,
+        "n_arithmetic": 0,
+        "n_memory": 0,
+        "n_branches": 1,
+        "n_calls": 0,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 0,
+        "n_defs": 0,
+        "n_uses": 1,
+        "n_live_in_estimate": 1,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 1,
+        "n_predecessors": 2,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 1
+      }
+    },
+    {
+      "label": "36",
+      "instructions": [
+        "%37 = load i32, i32* %7, align 4",
+        "%38 = add nsw i32 %37, 1",
+        "store i32 %38, i32* %7, align 4",
+        "br label %15, !llvm.loop !6"
+      ],
+      "features": {
+        "n_instructions": 4,
+        "n_arithmetic": 1,
+        "n_memory": 2,
+        "n_branches": 1,
+        "n_calls": 0,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 0,
+        "n_defs": 2,
+        "n_uses": 7,
+        "n_live_in_estimate": 2,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 1,
+        "n_predecessors": 1,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 1
+      }
+    },
+    {
+      "label": "39",
+      "instructions": [
+        "%40 = load i32, i32* %6, align 4",
+        "%41 = add nsw i32 %40, 1",
+        "%42 = sext i32 %41 to i64",
+        "%43 = getelementptr inbounds [5000 x i32], [5000 x i32]* @arr, i64 0, i64 %42",
+        "%44 = load i32, i32* %4, align 4",
+        "%45 = sext i32 %44 to i64",
+        "%46 = getelementptr inbounds [5000 x i32], [5000 x i32]* @arr, i64 0, i64 %45",
+        "call void @swap(i32* noundef %43, i32* noundef %46)",
+        "%47 = load i32, i32* %6, align 4",
+        "%48 = add nsw i32 %47, 1",
+        "ret i32 %48"
+      ],
+      "features": {
+        "n_instructions": 11,
+        "n_arithmetic": 2,
+        "n_memory": 5,
+        "n_branches": 0,
+        "n_calls": 1,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 2,
+        "has_return": 1,
+        "n_defs": 9,
+        "n_uses": 21,
+        "n_live_in_estimate": 2,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 0,
+        "n_predecessors": 1,
+        "n_select": 0,
+        "n_gep": 2,
+        "function_id": 1
+      }
+    },
+    {
+      "label": "quicksort.entry",
+      "instructions": [
+        "%3 = alloca i32, align 4",
+        "%4 = alloca i32, align 4",
+        "%5 = alloca i32, align 4",
+        "store i32 %0, i32* %3, align 4",
+        "store i32 %1, i32* %4, align 4",
+        "%6 = load i32, i32* %3, align 4",
+        "%7 = load i32, i32* %4, align 4",
+        "%8 = icmp slt i32 %6, %7",
+        "br i1 %8, label %9, label %19"
+      ],
+      "features": {
+        "n_instructions": 9,
+        "n_arithmetic": 0,
+        "n_memory": 7,
+        "n_branches": 1,
+        "n_calls": 0,
+        "n_comparisons": 1,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 0,
+        "n_defs": 6,
+        "n_uses": 17,
+        "n_live_in_estimate": 4,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 2,
+        "n_predecessors": 0,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 2
+      }
+    },
+    {
+      "label": "9",
+      "instructions": [
+        "%10 = load i32, i32* %3, align 4",
+        "%11 = load i32, i32* %4, align 4",
+        "%12 = call i32 @partition(i32 noundef %10, i32 noundef %11)",
+        "store i32 %12, i32* %5, align 4",
+        "%13 = load i32, i32* %3, align 4",
+        "%14 = load i32, i32* %5, align 4",
+        "%15 = sub nsw i32 %14, 1",
+        "call void @quicksort(i32 noundef %13, i32 noundef %15)",
+        "%16 = load i32, i32* %5, align 4",
+        "%17 = add nsw i32 %16, 1",
+        "%18 = load i32, i32* %4, align 4",
+        "call void @quicksort(i32 noundef %17, i32 noundef %18)",
+        "br label %19"
+      ],
+      "features": {
+        "n_instructions": 13,
+        "n_arithmetic": 2,
+        "n_memory": 7,
+        "n_branches": 1,
+        "n_calls": 3,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 0,
+        "n_defs": 9,
+        "n_uses": 26,
+        "n_live_in_estimate": 4,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 2,
+        "n_predecessors": 2,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 2
+      }
+    },
+    {
+      "label": "19",
+      "instructions": [
+        "ret void"
+      ],
+      "features": {
+        "n_instructions": 1,
+        "n_arithmetic": 0,
+        "n_memory": 0,
+        "n_branches": 0,
+        "n_calls": 0,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 1,
+        "n_defs": 0,
+        "n_uses": 0,
+        "n_live_in_estimate": 0,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 2,
+        "n_predecessors": 3,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 2
+      }
+    },
+    {
+      "label": "main.entry",
+      "instructions": [
+        "%1 = alloca i32, align 4",
+        "%2 = alloca i64, align 8",
+        "%3 = alloca i32, align 4",
+        "%4 = alloca i32, align 4",
+        "%5 = alloca i32, align 4",
+        "store i32 0, i32* %1, align 4",
+        "store i64 0, i64* %2, align 8",
+        "store i32 0, i32* %3, align 4",
+        "br label %6"
+      ],
+      "features": {
+        "n_instructions": 9,
+        "n_arithmetic": 0,
+        "n_memory": 8,
+        "n_branches": 1,
+        "n_calls": 0,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 0,
+        "n_defs": 5,
+        "n_uses": 9,
+        "n_live_in_estimate": 1,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 1,
+        "n_predecessors": 0,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 3
+      }
+    },
+    {
+      "label": "6",
+      "instructions": [
+        "%7 = load i32, i32* %3, align 4",
+        "%8 = icmp slt i32 %7, 200",
+        "br i1 %8, label %9, label %48"
+      ],
+      "features": {
+        "n_instructions": 3,
+        "n_arithmetic": 0,
+        "n_memory": 1,
+        "n_branches": 1,
+        "n_calls": 0,
+        "n_comparisons": 1,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 0,
+        "n_defs": 2,
+        "n_uses": 7,
+        "n_live_in_estimate": 3,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 2,
+        "n_predecessors": 2,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 3
+      }
+    },
+    {
+      "label": "9",
+      "instructions": [
+        "store i32 0, i32* %4, align 4",
+        "br label %10"
+      ],
+      "features": {
+        "n_instructions": 2,
+        "n_arithmetic": 0,
+        "n_memory": 1,
+        "n_branches": 1,
+        "n_calls": 0,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 0,
+        "n_defs": 0,
+        "n_uses": 2,
+        "n_live_in_estimate": 2,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 2,
+        "n_predecessors": 2,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 3
+      }
+    },
+    {
+      "label": "10",
+      "instructions": [
+        "%11 = load i32, i32* %4, align 4",
+        "%12 = icmp slt i32 %11, 5000",
+        "br i1 %12, label %13, label %26"
+      ],
+      "features": {
+        "n_instructions": 3,
+        "n_arithmetic": 0,
+        "n_memory": 1,
+        "n_branches": 1,
+        "n_calls": 0,
+        "n_comparisons": 1,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 0,
+        "n_defs": 2,
+        "n_uses": 7,
+        "n_live_in_estimate": 3,
+        "loop_depth": 1,
+        "loop_body_size": 18,
+        "n_loop_exits": 1,
+        "is_loop_header": 1,
+        "n_successors": 2,
+        "n_predecessors": 2,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 3
+      }
+    },
+    {
+      "label": "13",
+      "instructions": [
+        "%14 = load i32, i32* %4, align 4",
+        "%15 = sub nsw i32 5000, %14",
+        "%16 = load i32, i32* %3, align 4",
+        "%17 = mul nsw i32 %16, 7",
+        "%18 = add nsw i32 %15, %17",
+        "%19 = srem i32 %18, 5000",
+        "%20 = load i32, i32* %4, align 4",
+        "%21 = sext i32 %20 to i64",
+        "%22 = getelementptr inbounds [5000 x i32], [5000 x i32]* @arr, i64 0, i64 %21",
+        "store i32 %19, i32* %22, align 4",
+        "br label %23"
+      ],
+      "features": {
+        "n_instructions": 11,
+        "n_arithmetic": 4,
+        "n_memory": 5,
+        "n_branches": 1,
+        "n_calls": 0,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 1,
+        "has_return": 0,
+        "n_defs": 9,
+        "n_uses": 22,
+        "n_live_in_estimate": 3,
+        "loop_depth": 1,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 1,
+        "n_predecessors": 1,
+        "n_select": 0,
+        "n_gep": 1,
+        "function_id": 3
+      }
+    },
+    {
+      "label": "23",
+      "instructions": [
+        "%24 = load i32, i32* %4, align 4",
+        "%25 = add nsw i32 %24, 1",
+        "store i32 %25, i32* %4, align 4",
+        "br label %10, !llvm.loop !8"
+      ],
+      "features": {
+        "n_instructions": 4,
+        "n_arithmetic": 1,
+        "n_memory": 2,
+        "n_branches": 1,
+        "n_calls": 0,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 0,
+        "n_defs": 2,
+        "n_uses": 7,
+        "n_live_in_estimate": 2,
+        "loop_depth": 1,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 1,
+        "n_predecessors": 1,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 3
+      }
+    },
+    {
+      "label": "26",
+      "instructions": [
+        "call void @quicksort(i32 noundef 0, i32 noundef 4999)",
+        "store i32 0, i32* %5, align 4",
+        "br label %27"
+      ],
+      "features": {
+        "n_instructions": 3,
+        "n_arithmetic": 0,
+        "n_memory": 1,
+        "n_branches": 1,
+        "n_calls": 1,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 0,
+        "n_defs": 0,
+        "n_uses": 2,
+        "n_live_in_estimate": 2,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 2,
+        "n_predecessors": 2,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 3
+      }
+    },
+    {
+      "label": "27",
+      "instructions": [
+        "%28 = load i32, i32* %5, align 4",
+        "%29 = icmp slt i32 %28, 5000",
+        "br i1 %29, label %30, label %44"
+      ],
+      "features": {
+        "n_instructions": 3,
+        "n_arithmetic": 0,
+        "n_memory": 1,
+        "n_branches": 1,
+        "n_calls": 0,
+        "n_comparisons": 1,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 0,
+        "n_defs": 2,
+        "n_uses": 7,
+        "n_live_in_estimate": 3,
+        "loop_depth": 1,
+        "loop_body_size": 19,
+        "n_loop_exits": 1,
+        "is_loop_header": 1,
+        "n_successors": 2,
+        "n_predecessors": 2,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 3
+      }
+    },
+    {
+      "label": "30",
+      "instructions": [
+        "%31 = load i32, i32* %5, align 4",
+        "%32 = sext i32 %31 to i64",
+        "%33 = getelementptr inbounds [5000 x i32], [5000 x i32]* @arr, i64 0, i64 %32",
+        "%34 = load i32, i32* %33, align 4",
+        "%35 = load i32, i32* %5, align 4",
+        "%36 = add nsw i32 %35, 1",
+        "%37 = mul nsw i32 %34, %36",
+        "%38 = sext i32 %37 to i64",
+        "%39 = load i64, i64* %2, align 8",
+        "%40 = add nsw i64 %39, %38",
+        "store i64 %40, i64* %2, align 8",
+        "br label %41"
+      ],
+      "features": {
+        "n_instructions": 12,
+        "n_arithmetic": 3,
+        "n_memory": 6,
+        "n_branches": 1,
+        "n_calls": 0,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 2,
+        "has_return": 0,
+        "n_defs": 10,
+        "n_uses": 25,
+        "n_live_in_estimate": 3,
+        "loop_depth": 1,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 1,
+        "n_predecessors": 1,
+        "n_select": 0,
+        "n_gep": 1,
+        "function_id": 3
+      }
+    },
+    {
+      "label": "41",
+      "instructions": [
+        "%42 = load i32, i32* %5, align 4",
+        "%43 = add nsw i32 %42, 1",
+        "store i32 %43, i32* %5, align 4",
+        "br label %27, !llvm.loop !9"
+      ],
+      "features": {
+        "n_instructions": 4,
+        "n_arithmetic": 1,
+        "n_memory": 2,
+        "n_branches": 1,
+        "n_calls": 0,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 0,
+        "n_defs": 2,
+        "n_uses": 7,
+        "n_live_in_estimate": 2,
+        "loop_depth": 1,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 1,
+        "n_predecessors": 1,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 3
+      }
+    },
+    {
+      "label": "44",
+      "instructions": [
+        "br label %45"
+      ],
+      "features": {
+        "n_instructions": 1,
+        "n_arithmetic": 0,
+        "n_memory": 0,
+        "n_branches": 1,
+        "n_calls": 0,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 0,
+        "n_defs": 0,
+        "n_uses": 1,
+        "n_live_in_estimate": 1,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 1,
+        "n_predecessors": 1,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 3
+      }
+    },
+    {
+      "label": "45",
+      "instructions": [
+        "%46 = load i32, i32* %3, align 4",
+        "%47 = add nsw i32 %46, 1",
+        "store i32 %47, i32* %3, align 4",
+        "br label %6, !llvm.loop !10"
+      ],
+      "features": {
+        "n_instructions": 4,
+        "n_arithmetic": 1,
+        "n_memory": 2,
+        "n_branches": 1,
+        "n_calls": 0,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 0,
+        "n_defs": 2,
+        "n_uses": 7,
+        "n_live_in_estimate": 2,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 1,
+        "n_predecessors": 1,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 3
+      }
+    },
+    {
+      "label": "48",
+      "instructions": [
+        "%49 = load i64, i64* %2, align 8",
+        "%50 = call i32 (i8*, ...) @printf(i8* noundef getelementptr inbounds ([16 x i8], [16 x i8]* @.str, i64 0, i64 0), i64 noundef %49)",
+        "ret i32 0"
+      ],
+      "features": {
+        "n_instructions": 3,
+        "n_arithmetic": 0,
+        "n_memory": 1,
+        "n_branches": 0,
+        "n_calls": 1,
+        "n_comparisons": 0,
+        "n_phi": 0,
+        "n_cast": 0,
+        "has_return": 1,
+        "n_defs": 2,
+        "n_uses": 4,
+        "n_live_in_estimate": 1,
+        "loop_depth": 0,
+        "loop_body_size": 0,
+        "n_loop_exits": 0,
+        "is_loop_header": 0,
+        "n_successors": 0,
+        "n_predecessors": 1,
+        "n_select": 0,
+        "n_gep": 0,
+        "function_id": 3
+      }
+    }
+  ],
+  "edges": [
+    {
+      "src": "partition.entry",
+      "dst": "15",
+      "type": "tree",
+      "features": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "src": "15",
+      "dst": "19",
+      "type": "tree",
+      "features": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "src": "15",
+      "dst": "39",
+      "type": "tree",
+      "features": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "src": "19",
+      "dst": "26",
+      "type": "tree",
+      "features": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "src": "19",
+      "dst": "35",
+      "type": "forward",
+      "features": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "src": "26",
+      "dst": "35",
+      "type": "tree",
+      "features": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "src": "35",
+      "dst": "36",
+      "type": "tree",
+      "features": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "src": "36",
+      "dst": "15",
+      "type": "back",
+      "features": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "src": "quicksort.entry",
+      "dst": "9",
+      "type": "cross",
+      "features": [
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "src": "quicksort.entry",
+      "dst": "19",
+      "type": "cross",
+      "features": [
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "src": "9",
+      "dst": "19",
+      "type": "back",
+      "features": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "src": "main.entry",
+      "dst": "6",
+      "type": "cross",
+      "features": [
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "src": "6",
+      "dst": "9",
+      "type": "tree",
+      "features": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "src": "6",
+      "dst": "48",
+      "type": "tree",
+      "features": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "src": "9",
+      "dst": "10",
+      "type": "tree",
+      "features": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "src": "10",
+      "dst": "13",
+      "type": "tree",
+      "features": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "src": "10",
+      "dst": "26",
+      "type": "back",
+      "features": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "src": "13",
+      "dst": "23",
+      "type": "tree",
+      "features": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "src": "23",
+      "dst": "10",
+      "type": "back",
+      "features": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "src": "26",
+      "dst": "27",
+      "type": "tree",
+      "features": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "src": "27",
+      "dst": "30",
+      "type": "tree",
+      "features": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "src": "27",
+      "dst": "44",
+      "type": "tree",
+      "features": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "src": "30",
+      "dst": "41",
+      "type": "tree",
+      "features": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "src": "41",
+      "dst": "27",
+      "type": "back",
+      "features": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "src": "44",
+      "dst": "45",
+      "type": "tree",
+      "features": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "src": "45",
+      "dst": "6",
+      "type": "tree",
+      "features": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "graph_features": {
+    "n_blocks": 24,
+    "n_edges": 26,
+    "cyclomatic_complexity": 4,
+    "total_instructions": 157,
+    "avg_block_size": 6.541666666666667
+  },
+  "loop_info": [
+    {
+      "header": "10",
+      "body": [
+        "10",
+        "13",
+        "23"
+      ],
+      "depth": 0,
+      "n_exits": 1,
+      "body_size": 18
+    },
+    {
+      "header": "27",
+      "body": [
+        "27",
+        "30",
+        "41"
+      ],
+      "depth": 0,
+      "n_exits": 1,
+      "body_size": 19
+    }
+  ],
+  "dominator_tree": {
+    "36": "35",
+    "39": "15",
+    "10": "9",
+    "13": "10",
+    "23": "13",
+    "27": "26",
+    "30": "27",
+    "41": "30",
+    "44": "27",
+    "45": "44",
+    "48": "6"
+  }
+}

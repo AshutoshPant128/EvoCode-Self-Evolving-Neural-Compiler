@@ -1,0 +1,69 @@
+2026-04-26 13:39:00,271 | INFO | MultiStepCompilerEnv initialized with 8 programs, max_steps=15, 25 actions
+Train: 7 programs, Val: 1 programs
+Action space: 25 actions (24 passes + stop)
+Max steps per episode: 15
+
+Multi-Step PPO Training: 100 epochs, lr=0.0003
+Shaping weight=0.3, Terminal weight=1.0
+Rollout update every 32 transitions
+Curiosity: ON (beta=0.3)
+====================================================================================================
+[Epoch   1/100] train: R=-0.211 spd=1.00x IR↓=0.0% passes=15.0 | val: R=-1.655 spd=0.88x passes=15.0 | progs= 3 lr=3.0e-04 pat=20
+[Epoch   2/100] train: R=-0.091 spd=1.03x IR↓=0.0% passes=13.0 | val: R=-1.652 spd=0.89x passes=15.0 | progs= 3 lr=3.0e-04 pat=20
+[Epoch   3/100] train: R=-0.225 spd=0.99x IR↓=0.0% passes=11.7 | val: R=-1.655 spd=0.89x passes=15.0 | progs= 3 lr=3.0e-04 pat=19
+[Epoch   4/100] train: R=-0.217 spd=0.92x IR↓=0.0% passes=11.3 | val: R=-1.663 spd=0.88x passes=15.0 | progs= 3 lr=3.0e-04 pat=18
+[Epoch   5/100] train: R=-0.206 spd=1.03x IR↓=0.0% passes=15.0 | val: R=-1.662 spd=0.88x passes=15.0 | progs= 3 lr=3.0e-04 pat=17
+[Epoch   6/100] train: R=-0.165 spd=1.02x IR↓=0.0% passes=15.0 | val: R=-1.661 spd=0.88x passes=15.0 | progs= 4 lr=3.0e-04 pat=16
+[Epoch   7/100] train: R=-0.212 spd=1.05x IR↓=0.0% passes=15.0 | val: R=-1.653 spd=0.89x passes=15.0 | progs= 4 lr=3.0e-04 pat=15
+[Epoch   8/100] train: R=-0.206 spd=1.03x IR↓=0.0% passes=14.8 | val: R=-1.533 spd=1.01x passes=15.0 | progs= 4 lr=3.0e-04 pat=20
+[Epoch   9/100] train: R=-0.139 spd=0.98x IR↓=0.0% passes=12.5 | val: R=-1.657 spd=0.88x passes=15.0 | progs= 4 lr=3.0e-04 pat=19
+[Epoch  10/100] train: R=-0.274 spd=1.02x IR↓=0.0% passes=15.0 | val: R=-1.187 spd=1.15x passes=15.0 | progs= 4 lr=2.9e-04 pat=20
+[Epoch  11/100] train: R=-0.134 spd=1.03x IR↓=0.0% passes=15.0 | val: R=-1.541 spd=1.00x passes=15.0 | progs= 4 lr=2.9e-04 pat=19
+[Epoch  12/100] train: R=-0.193 spd=1.04x IR↓=0.0% passes=14.2 | val: R=-1.652 spd=0.89x passes=15.0 | progs= 4 lr=2.9e-04 pat=18
+[Epoch  13/100] train: R=-0.237 spd=1.05x IR↓=0.0% passes=15.0 | val: R=-1.662 spd=0.88x passes=15.0 | progs= 4 lr=2.9e-04 pat=17
+[Epoch  14/100] train: R=-0.227 spd=1.03x IR↓=0.0% passes=15.0 | val: R=-1.352 spd=0.79x passes=15.0 | progs= 5 lr=2.9e-04 pat=16
+[Epoch  15/100] train: R=-0.268 spd=1.03x IR↓=0.0% passes=12.0 | val: R=-1.662 spd=0.88x passes=15.0 | progs= 5 lr=2.9e-04 pat=15
+[Epoch  16/100] train: R=-0.421 spd=0.94x IR↓=0.0% passes=15.0 | val: R=-1.456 spd=0.88x passes=15.0 | progs= 5 lr=2.8e-04 pat=14
+[Epoch  17/100] train: R=-0.174 spd=1.05x IR↓=0.0% passes=15.0 | val: R=-1.533 spd=1.01x passes=15.0 | progs= 5 lr=2.8e-04 pat=13
+[Epoch  18/100] train: R=-0.468 spd=0.91x IR↓=0.0% passes=15.0 | val: R=-1.384 spd=1.16x passes=15.0 | progs= 5 lr=2.8e-04 pat=12
+[Epoch  19/100] train: R=-0.110 spd=1.05x IR↓=0.0% passes=15.0 | val: R=-1.660 spd=0.88x passes=15.0 | progs= 5 lr=2.8e-04 pat=11
+[Epoch  20/100] train: R=-0.236 spd=1.04x IR↓=0.0% passes=15.0 | val: R=-1.654 spd=0.89x passes=15.0 | progs= 5 lr=2.7e-04 pat=10
+[Epoch  21/100] train: R=-0.223 spd=0.98x IR↓=0.0% passes=15.0 | val: R=-1.661 spd=0.88x passes=15.0 | progs= 5 lr=2.7e-04 pat=9
+[Epoch  22/100] train: R=-0.287 spd=0.97x IR↓=0.0% passes=15.0 | val: R=-1.659 spd=0.88x passes=15.0 | progs= 5 lr=2.7e-04 pat=8
+[Epoch  23/100] train: R=-0.223 spd=1.03x IR↓=0.0% passes=15.0 | val: R=-1.456 spd=0.88x passes=15.0 | progs= 6 lr=2.7e-04 pat=7
+[Epoch  24/100] train: R=-0.359 spd=0.88x IR↓=0.0% passes=15.0 | val: R=-1.532 spd=1.01x passes=15.0 | progs= 6 lr=2.6e-04 pat=6
+[Epoch  25/100] train: R=-0.218 spd=0.95x IR↓=0.0% passes=12.8 | val: R=-1.054 spd=0.89x passes=15.0 | progs= 6 lr=2.6e-04 pat=20
+[Epoch  26/100] train: R=-0.263 spd=0.95x IR↓=0.0% passes=14.0 | val: R=-1.451 spd=0.89x passes=15.0 | progs= 6 lr=2.6e-04 pat=19
+[Epoch  27/100] train: R=-0.352 spd=0.87x IR↓=0.0% passes=13.3 | val: R=-1.154 spd=0.89x passes=15.0 | progs= 6 lr=2.5e-04 pat=18
+[Epoch  28/100] train: R=-0.331 spd=0.93x IR↓=0.0% passes=15.0 | val: R=-1.660 spd=0.88x passes=15.0 | progs= 6 lr=2.5e-04 pat=17
+[Epoch  29/100] train: R=-0.299 spd=0.94x IR↓=0.0% passes=15.0 | val: R=-1.661 spd=0.88x passes=15.0 | progs= 6 lr=2.5e-04 pat=16
+[Epoch  30/100] train: R=-0.396 spd=0.99x IR↓=0.0% passes=15.0 | val: R=-1.657 spd=0.88x passes=15.0 | progs= 6 lr=2.4e-04 pat=15
+[Epoch  31/100] train: R=-0.340 spd=0.97x IR↓=0.0% passes=15.0 | val: R=-1.651 spd=0.89x passes=15.0 | progs= 7 lr=2.4e-04 pat=14
+[Epoch  32/100] train: R=-0.453 spd=0.89x IR↓=0.0% passes=15.0 | val: R=-1.660 spd=0.88x passes=15.0 | progs= 7 lr=2.3e-04 pat=13
+[Epoch  33/100] train: R=-0.362 spd=0.91x IR↓=0.0% passes=14.9 | val: R=-1.536 spd=1.00x passes=15.0 | progs= 7 lr=2.3e-04 pat=12
+[Epoch  34/100] train: R=-0.308 spd=0.90x IR↓=0.0% passes=14.4 | val: R=-1.747 spd=0.79x passes=15.0 | progs= 7 lr=2.3e-04 pat=11
+[Epoch  35/100] train: R=-0.356 spd=0.83x IR↓=0.0% passes=15.0 | val: R=-1.825 spd=0.72x passes=15.0 | progs= 7 lr=2.2e-04 pat=10
+[Epoch  36/100] train: R=-0.323 spd=0.84x IR↓=0.0% passes=11.7 | val: R=-1.661 spd=0.88x passes=15.0 | progs= 7 lr=2.2e-04 pat=9
+[Epoch  37/100] train: R=-0.344 spd=0.95x IR↓=0.0% passes=15.0 | val: R=-1.660 spd=0.88x passes=15.0 | progs= 7 lr=2.1e-04 pat=8
+[Epoch  38/100] train: R=-0.282 spd=0.96x IR↓=0.0% passes=15.0 | val: R=-1.462 spd=0.88x passes=15.0 | progs= 7 lr=2.1e-04 pat=7
+[Epoch  39/100] train: R=-0.375 spd=0.81x IR↓=0.0% passes=15.0 | val: R=-1.753 spd=0.79x passes=15.0 | progs= 7 lr=2.1e-04 pat=6
+[Epoch  40/100] train: R=-0.332 spd=0.99x IR↓=0.0% passes=15.0 | val: R=-1.541 spd=1.00x passes=15.0 | progs= 7 lr=2.0e-04 pat=5
+[Epoch  41/100] train: R=-0.383 spd=0.90x IR↓=0.0% passes=13.0 | val: R=-1.655 spd=0.89x passes=15.0 | progs= 7 lr=2.0e-04 pat=4
+[Epoch  42/100] train: R=-0.384 spd=0.93x IR↓=0.0% passes=15.0 | val: R=-1.382 spd=1.16x passes=15.0 | progs= 7 lr=1.9e-04 pat=3
+[Epoch  43/100] train: R=-0.229 spd=0.97x IR↓=0.0% passes=15.0 | val: R=-1.652 spd=0.89x passes=15.0 | progs= 7 lr=1.9e-04 pat=2
+[Epoch  44/100] train: R=-0.319 spd=0.91x IR↓=0.0% passes=15.0 | val: R=-1.658 spd=0.88x passes=15.0 | progs= 7 lr=1.8e-04 pat=1
+[Epoch  45/100] train: R=-0.189 spd=0.96x IR↓=0.0% passes=12.9 | val: R=-1.652 spd=0.89x passes=15.0 | progs= 7 lr=1.8e-04 pat=0
+Early stopping at epoch 45
+====================================================================================================
+Training complete. Model: models/ppo_multistep.pth
+Best model: models/ppo_multistep_best.pth
+History: training_history_multistep.csv
+Train: reward=-0.288, speedup=0.96x, IR↓=0.0%, passes=14.4
+Val:   reward=-1.577, speedup=0.91x, IR↓=0.0%
+
+Top pass sequences:
+  [  1x] loop-rotate,simplifycfg,sccp,jump-threading,sroa,loop-simplify,sroa,licm,memcpyopt,dse,loop-rotate,indvars,argpromotion,mem2reg,argpromotion
+  [  1x] indvars,early-cse,correlated-propagation,loop-rotate,loop-simplify,sroa,inline,correlated-propagation,argpromotion,loop-unroll,simplifycfg,tailcallelim,globaldce,globaldce,dce
+  [  1x] loop-simplify,early-cse,loop-simplify,licm,sroa,indvars,loop-deletion,inline,instcombine,reassociate,memcpyopt,simplifycfg,sccp,sccp,loop-rotate
+  [  1x] gvn,memcpyopt,loop-rotate,licm,simplifycfg,memcpyopt,loop-rotate,correlated-propagation,sccp,inline,dce,globaldce,simplifycfg,dse,argpromotion
+  [  1x] loop-simplify,reassociate,mem2reg,gvn,dse,correlated-propagation,dce,sroa,early-cse,indvars,sroa,mem2reg,loop-deletion,sccp,gvn

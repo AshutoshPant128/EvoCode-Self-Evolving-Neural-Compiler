@@ -1,0 +1,9 @@
+click
+torch
+numpy
+torch-geometric
+graphviz
+streamlit
+scipy
+matplotlib
+pandas
